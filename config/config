@@ -25,4 +25,4 @@ gki-android16-6.12=
 
 # ==================== SukiSU 的 commit hash ====================
 # 仅当 custom=true 且使用 SukiSU 变体时生效
-sukisu=e2a78aaaa089afe856797f5606aef766834a5ef3
+sukisu=e2a78aa
